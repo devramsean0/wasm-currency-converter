@@ -7,12 +7,15 @@
     inputs.cargo-doc-live.flakeModule
   ];
   perSystem = { config, self', pkgs, lib, ... }: {
-    rust-project.crates."fortran-currency-converter".crane.args = {
-      buildInputs = lib.optionals pkgs.stdenv.isDarwin (
-        with pkgs.darwin.apple_sdk.frameworks; [
-          IOKit
-        ]
-      );
+    rust-project.crates."fortran-currency-converter" = {
+      path = ../../.;
+      crane.args = {
+        buildInputs = lib.optionals pkgs.stdenv.isDarwin (
+          with pkgs.darwin.apple_sdk.frameworks; [
+            IOKit
+          ]
+        );
+      };
     };
     packages.default = self'.packages.fortran-currency-converter;
   };
