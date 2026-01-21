@@ -4,7 +4,7 @@ set -euo pipefail
 # Get the project root directory (parent of scripts/)
 PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 
-echo "=== Building Fortran Currency Converter ==="
+echo "=== Building WASM Currency Converter ==="
 echo ""
 
 # Step 1: Build all Rust crates in the workspace

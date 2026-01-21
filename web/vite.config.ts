@@ -10,14 +10,6 @@ export default defineConfig({
     devtools(),
     solidPlugin(),
     tailwindcss(),
-    viteStaticCopy({
-      targets: [
-        {
-          src: resolve(__dirname, '../wasm/pkg/wasm_bg.wasm'),
-          dest: '.'
-        }
-      ]
-    })
   ],
   server: {
     port: 3000,

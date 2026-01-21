@@ -11,7 +11,6 @@
         just
         nixd # Nix language server
         bacon
-        gfortran
         wasm-pack
         bun
         #        config.process-compose.cargo-doc-live.outputs.package

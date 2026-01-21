@@ -8,7 +8,7 @@
   ];
   perSystem = { config, self', pkgs, lib, ... }: {
     rust-project.crates."fortran-currency-converter" = {
-      path = ../../.;
+      path = ../../wasm;
       crane.args = {
         buildInputs = lib.optionals pkgs.stdenv.isDarwin (
           with pkgs.darwin.apple_sdk.frameworks; [

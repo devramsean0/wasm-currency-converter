@@ -1,8 +1,8 @@
 use wasm_bindgen::prelude::*;
 
 #[wasm_bindgen]
-pub fn convert(value: f32, rate: f32) -> f32 {
-    fortran_currency_converter::convert(value, rate)
+pub fn convert(value: f64, rate: f64) -> f64 {
+    return value * rate;
 }
 
 #[cfg(test)]
