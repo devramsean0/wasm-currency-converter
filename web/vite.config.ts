@@ -24,9 +24,6 @@ export default defineConfig({
     target: 'esnext',
   },
   resolve: {
-    alias: {
-      'env': '/src/env-shim.js'
-    }
   },
   optimizeDeps: {
     exclude: ['fortran-currency-converter']
